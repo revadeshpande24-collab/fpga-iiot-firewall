@@ -1,0 +1,17 @@
+Time resolution is 1 ps
+PASS: Reset check
+PASS: Packet check 2
+PASS: Packet check 3
+PASS: Packet check 4
+PASS: Packet check 5
+PASS: Packet check 6
+PASS: Packet check 7
+PASS: Packet check 8
+--------------------------------
+Total checks : 8
+Failures     : 0
+Allowed      : 2
+Dropped      : 5
+--------------------------------
+ALL TESTS PASSED
+$finish called at time : 160 ns : File "D:/Vivado/IIoT_firewall_final/IIoT_firewall_final.srcs/sim_1/new/tb_firewall_core.v" Line 186
